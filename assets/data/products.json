@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "name": "Kubbe Çadır 2 Kişilik",
+    "category": "Çadır",
+    "price": 1850,
+    "tagline": "Hafif, 5 dakikada kurulur",
+    "description": "İki kişilik, çift katmanlı kubbe çadır. Su geçirmez dış tente ve sineklikli kapısı sayesinde yaz kampları için ideal. Taşıma çantasıyla birlikte gelir.",
+    "specs": {
+      "Ağırlık": "2,4 kg",
+      "Kapasite": "2 kişi",
+      "Su direnci": "3000 mm"
+    },
+    "image": "assets/images/urun_1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Aile Çadırı 4 Kişilik",
+    "category": "Çadır",
+    "price": 3299,
+    "tagline": "Geniş iç alan, iki oda",
+    "description": "Ailecek kamp yapanlar için iki yatak bölmeli, ayakta durulabilecek yükseklikte geniş çadır. Ön tarafındaki sundurma eşyalar için alan sağlar.",
+    "specs": {
+      "Ağırlık": "7,8 kg",
+      "Kapasite": "4 kişi",
+      "Su direnci": "4000 mm"
+    },
+    "image": "assets/images/urun_2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Uyku Tulumu -5°C",
+    "category": "Uyku",
+    "price": 1290,
+    "tagline": "Soğuk gecelerde sıcak tutar",
+    "description": "Mumya tipi, kapüşonlu uyku tulumu. -5°C konfor sıcaklığına kadar rahat bir uyku sunar. Sıkıştırma çantasıyla küçük bir hacme sığar.",
+    "specs": {
+      "Konfor": "-5°C",
+      "Ağırlık": "1,6 kg",
+      "Boy": "220 cm"
+    },
+    "image": "assets/images/urun_3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Şişme Kamp Matı",
+    "category": "Uyku",
+    "price": 649,
+    "tagline": "Yerden yalıtım, rahat uyku",
+    "description": "Kendinden şişme valfli kamp matı. Yerden gelen soğuğu keser, katlandığında bir şişe boyutuna iner.",
+    "specs": {
+      "Kalınlık": "5 cm",
+      "Ağırlık": "650 g",
+      "Boy": "190 cm"
+    },
+    "image": "assets/images/urun_4.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Portatif Kamp Ocağı",
+    "category": "Mutfak",
+    "price": 549,
+    "tagline": "Kartuşlu, piezo ateşlemeli",
+    "description": "Katlanabilir ayaklı, rüzgar korumalı tek gözlü kamp ocağı. Piezo ateşleme sayesinde çakmağa gerek kalmaz.",
+    "specs": {
+      "Güç": "3000 W",
+      "Ağırlık": "320 g",
+      "Yakıt": "Bütan"
+    },
+    "image": "assets/images/urun_5.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Çelik Termos 1 L",
+    "category": "Mutfak",
+    "price": 459,
+    "tagline": "24 saat sıcak, 24 saat soğuk",
+    "description": "Çift cidarlı paslanmaz çelik termos. Kapağı bardak olarak da kullanılabilir. Sabah kahvesi için kampın vazgeçilmezi.",
+    "specs": {
+      "Hacim": "1 L",
+      "Sıcak tutma": "24 saat",
+      "Malzeme": "Çelik"
+    },
+    "image": "assets/images/urun_6.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Kamp Tencere Seti",
+    "category": "Mutfak",
+    "price": 789,
+    "tagline": "İç içe geçen 4 parça",
+    "description": "Tencere, tava, kapak ve iki kaseden oluşan alüminyum set. Parçalar iç içe geçerek tek bir torbaya sığar.",
+    "specs": {
+      "Parça": "4 adet",
+      "Ağırlık": "540 g",
+      "Malzeme": "Alüminyum"
+    },
+    "image": "assets/images/urun_7.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Şarjlı Kafa Lambası",
+    "category": "Aydınlatma",
+    "price": 299,
+    "tagline": "USB-C ile şarj, 3 mod",
+    "description": "Gece yürüyüşleri ve çadır içi kullanım için hafif kafa lambası. Kırmızı ışık modu gözü yormadan çevreyi aydınlatır.",
+    "specs": {
+      "Işık": "350 lümen",
+      "Pil": "8 saat",
+      "Şarj": "USB-C"
+    },
+    "image": "assets/images/urun_8.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Gazyağlı Kamp Feneri",
+    "category": "Aydınlatma",
+    "price": 419,
+    "tagline": "Nostaljik, sıcak bir ışık",
+    "description": "Klasik tasarımlı gazyağlı fener. Fitili ayarlanarak ışığı kısılabilir, sapı sayesinde çadırın önüne ya da bir dala asılabilir.",
+    "specs": {
+      "Yakıt": "Gazyağı",
+      "Yanma": "15 saat",
+      "Ağırlık": "750 g"
+    },
+    "image": "assets/images/urun_9.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Sırt Çantası 45 L",
+    "category": "Ekipman",
+    "price": 1499,
+    "tagline": "Ayarlanabilir sırt sistemi",
+    "description": "Hafta sonu kampları için 45 litrelik trekking çantası. Yağmurluğu, bel kemeri ve çok sayıda cebi var.",
+    "specs": {
+      "Hacim": "45 L",
+      "Ağırlık": "1,3 kg",
+      "Yağmurluk": "Var"
+    },
+    "image": "assets/images/urun_10.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Trekking Botu",
+    "category": "Ekipman",
+    "price": 2499,
+    "tagline": "Su geçirmez, bilek destekli",
+    "description": "Zorlu patikalar için bilek destekli, su geçirmez membranlı trekking botu. Kaymaz tabanı ıslak zeminde de güvenli adım attırır.",
+    "specs": {
+      "Numara": "36-46",
+      "Ağırlık": "620 g",
+      "Su geçirmez": "Evet"
+    },
+    "image": "assets/images/urun_11.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Klasik Pusula",
+    "category": "Ekipman",
+    "price": 189,
+    "tagline": "Telefon çekmese de yolunu bul",
+    "description": "Sıvı dolgulu, cetvelli klasik pusula. Harita okumayı öğrenmek ve kaybolmamak için çantada bulunması gereken küçük bir yardımcı.",
+    "specs": {
+      "Ağırlık": "35 g",
+      "Cetvel": "Var",
+      "Boyut": "10 cm"
+    },
+    "image": "assets/images/urun_12.jpg"
+  }
+]
